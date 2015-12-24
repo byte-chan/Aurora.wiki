@@ -11,3 +11,7 @@ TODO recursive #include
 ## APIs available for use by OS and apps
 - [[aFile|aFile API]]
 - [[aUtil|aUtil API]]
+
+## app table for apps
+- execPath: path to directory with app files, apps/<app id>
+- dataPath: app data path... appdata/<app id>
