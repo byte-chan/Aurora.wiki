@@ -5,9 +5,9 @@
 TODO recursive #include
 
 ## files on disk
-- [[info|SDK docs/disk info]]
+- [[info|disk info]]
 - other files on disk (app executable, images, ...)
 
 ## APIs available for use by OS and apps
-- [[aFile|SDK docs/aFile API]]
-- [[aUtil|SDK docs/aUtil API]]
+- [[aFile|aFile API]]
+- [[aUtil|aUtil API]]
