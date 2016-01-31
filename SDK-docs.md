@@ -13,5 +13,5 @@ TODO recursive #include
 - [[aUtil|aUtil API]]
 
 ## app table for apps
-- execPath: path to directory with app files, apps/<app id>
-- dataPath: app data path... appdata/<app id>
+- execPath: path to directory with app files, apps/\<app id\>
+- dataPath: app data path... appdata/\<app id\>
