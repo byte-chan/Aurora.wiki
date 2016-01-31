@@ -4,7 +4,7 @@
 - lua-preproc: basic lua "preprocessor", support for #include filename => keep the app files as 1 executable  
 <del>TODO recursive #include</del><ins>#include is recursive!</ins>
 
-## files on disk
+## Files on disk
 - [[<del>info</del><ins>aInfo</ins>|disk info]]
 - other files on disk (app executable, images, ...)
 
