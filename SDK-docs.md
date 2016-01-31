@@ -5,7 +5,7 @@
 TODO recursive #include
 
 ## files on disk
-- [[info|disk info]]
+- [[<del>info</del><ins>aInfo</ins>|disk info]]
 - other files on disk (app executable, images, ...)
 
 ## APIs available for use by OS and apps
