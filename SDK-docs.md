@@ -2,7 +2,7 @@
 
 ## SDK tools
 - lua-preproc: basic lua "preprocessor", support for #include filename => keep the app files as 1 executable  
-TODO recursive #include
+<del>TODO recursive #include</del><ins>#include is recursive!</ins>
 
 ## files on disk
 - [[<del>info</del><ins>aInfo</ins>|disk info]]
