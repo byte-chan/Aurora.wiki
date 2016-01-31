@@ -11,6 +11,9 @@ TODO recursive #include
 ## APIs available for use by OS and apps
 - [[aFile|aFile API]]
 - [[aUtil|aUtil API]]
+- [[argparser|argparser API]]
+- [[base64|base64 API]]
+- [[img|img API]] (it's a thing)
 
 ## app table for apps
 - execPath: path to directory with app files, apps/\<app id\>
