@@ -18,3 +18,6 @@
 ## app table for apps
 - execPath: path to directory with app files, apps/\<app id\>
 - dataPath: app data path... appdata/\<app id\>
+
+## how to make game
+- see [[how to make game]]
