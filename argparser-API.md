@@ -7,7 +7,7 @@
 ## opts
 ```lua
 {
-    optionName = {shortOpt, longOpt[, default = <default value>},
+    optionName = {shortOpt, longOpt[, default = <default value>]},
     ...
 }
 ```
